@@ -10,6 +10,9 @@
 // What the game tells: the player's weapon (+0x29C), its state (+0xD8), its ammo (+0xF4), its zoom, and each shot
 // (the wait between shots, hooks.cpp). Which states are a reload or a weapon change is read from settings.txt, and
 // every state change can be logged ("weapons: state") so they can be checked against the game.
+#ifndef NOMINMAX
+#define NOMINMAX
+#endif
 #include <windows.h>
 
 #include <algorithm>
